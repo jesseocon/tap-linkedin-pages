@@ -852,7 +852,7 @@ class IndustryStream(LookupStream):
             o = details.get(org) or {}
             ids += [digits(i) for i in o.get("industriesV2") or o.get("industries") or []]
         ids = sorted({i for i in ids if i}, key=int)
-        for key, value in self.src.batch_get("industries", ids, "repeat").items():
+        for key, value in self.src.batch_get("industries", ids, "list").items():
             yield {"id": int(key), "name": localized_name(value.get("name"))}
 
 

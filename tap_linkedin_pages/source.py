@@ -390,7 +390,7 @@ class Source:
         return self._cached(("all", path), lambda: list(self.li.elements(f"{V2_API}/{path}", "", finder=False)))
 
     def batch_get(self, path: str, ids: list[str], style: str) -> dict[str, dict[str, Any]]:
-        """/v2 batch get: style "list" (ids=List(1,2)) or "repeat" (ids=1&ids=2)."""
+        """/v2 batch get: style "list" (ids=List(1,2), what /v2/industries and /v2/geo take) or "repeat" (ids=1&ids=2)."""
         found: dict[str, dict[str, Any]] = {}
         for i in range(0, len(ids), 50):
             chunk = ids[i : i + 50]

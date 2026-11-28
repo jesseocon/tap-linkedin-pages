@@ -1,6 +1,6 @@
 [project]
 name = "tap-linkedin-pages"
-version = "0.1.0"
+version = "0.1.1"
 description = "Singer tap for LinkedIn Company Pages (Pages, posts, follower, page, share and video statistics) with Fivetran's table names, built with the Meltano Singer SDK."
 readme = "README.md"
 authors = [{ name = "Jesse Ocon", email = "jesse.ocon@growthnirvana.com" }]

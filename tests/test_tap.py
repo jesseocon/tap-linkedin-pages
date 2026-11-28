@@ -107,7 +107,7 @@ class FakeLinkedIn:
         if path in ("/v2/functions", "/v2/seniorities"):
             return Response(200, fixture(path.rsplit("/", 1)[-1]))
         if path == "/v2/industries":
-            assert query == "ids=31"
+            assert query == "ids=List(31)"  # LinkedIn answers 400 to ids=31&ids=32 (checked live 2026-11-27)
             return Response(200, fixture("industries"))
         if path == "/v2/geo":
             assert query == "ids=List(90000064,103644278)"
