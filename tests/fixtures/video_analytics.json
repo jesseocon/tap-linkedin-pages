@@ -1,0 +1,18 @@
+{
+  "elements": [
+    {
+      "entity": "urn:li:ugcPost:7300000000000000001",
+      "timeRange": {
+        "start": 1795564800000,
+        "end": 1795651200000
+      },
+      "type": "VIDEO_VIEW",
+      "value": 31
+    }
+  ],
+  "paging": {
+    "count": 100,
+    "start": 0,
+    "links": []
+  }
+}

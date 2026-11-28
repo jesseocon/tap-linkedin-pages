@@ -1,0 +1,13 @@
+{
+  "results": {
+    "urn:li:image:C4E10AQ": {
+      "id": "urn:li:image:C4E10AQ",
+      "owner": "urn:li:organization:1001",
+      "status": "AVAILABLE",
+      "downloadUrl": "https://media.licdn.com/dms/image/C4E10AQ",
+      "downloadUrlExpiresAt": 1796083200000
+    }
+  },
+  "statuses": {},
+  "errors": {}
+}

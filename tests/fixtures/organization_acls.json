@@ -1,0 +1,22 @@
+{
+  "elements": [
+    {
+      "role": "ADMINISTRATOR",
+      "organization": "urn:li:organization:1001",
+      "roleAssignee": "urn:li:person:abc",
+      "state": "APPROVED"
+    },
+    {
+      "role": "ANALYST",
+      "organization": "urn:li:organization:1002",
+      "roleAssignee": "urn:li:person:abc",
+      "state": "APPROVED"
+    }
+  ],
+  "paging": {
+    "count": 100,
+    "start": 0,
+    "total": 2,
+    "links": []
+  }
+}

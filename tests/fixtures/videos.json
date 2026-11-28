@@ -1,0 +1,17 @@
+{
+  "results": {
+    "urn:li:video:C5605AQ": {
+      "id": "urn:li:video:C5605AQ",
+      "owner": "urn:li:organization:1001",
+      "status": "AVAILABLE",
+      "duration": 42000,
+      "aspectRatioWidth": 16.0,
+      "aspectRatioHeight": 9.0,
+      "thumbnail": "https://media.licdn.com/thumb",
+      "downloadUrl": "https://media.licdn.com/video",
+      "downloadUrlExpiresAt": 1796083200000
+    }
+  },
+  "statuses": {},
+  "errors": {}
+}

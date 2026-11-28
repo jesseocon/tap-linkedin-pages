@@ -1,0 +1,18 @@
+{
+  "elements": [
+    {
+      "name": {
+        "localized": {
+          "en_US": "Marketing"
+        }
+      },
+      "id": 12,
+      "$URN": "urn:li:function:12"
+    }
+  ],
+  "paging": {
+    "count": 100,
+    "start": 0,
+    "links": []
+  }
+}

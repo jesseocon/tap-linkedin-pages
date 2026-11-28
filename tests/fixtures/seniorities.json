@@ -1,0 +1,18 @@
+{
+  "elements": [
+    {
+      "name": {
+        "localized": {
+          "en_US": "Senior"
+        }
+      },
+      "id": 4,
+      "$URN": "urn:li:seniority:4"
+    }
+  ],
+  "paging": {
+    "count": 100,
+    "start": 0,
+    "links": []
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "statuses": {},
+  "results": {
+    "31": {
+      "name": {
+        "localized": {
+          "en_US": "Hospitality"
+        }
+      },
+      "id": 31,
+      "$URN": "urn:li:industry:31"
+    }
+  },
+  "errors": {}
+}

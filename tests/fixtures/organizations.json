@@ -1,0 +1,97 @@
+{
+  "results": {
+    "1001": {
+      "id": 1001,
+      "vanityName": "acme-hotels",
+      "localizedName": "Acme Hotels",
+      "localizedWebsite": "https://acme.example",
+      "localizedDescription": "Hotels.",
+      "name": {
+        "localized": {
+          "en_US": "Acme Hotels"
+        },
+        "preferredLocale": {
+          "country": "US",
+          "language": "en"
+        }
+      },
+      "description": {
+        "localized": {
+          "en_US": "Hotels."
+        },
+        "preferredLocale": {
+          "country": "US",
+          "language": "en"
+        }
+      },
+      "website": {
+        "localized": {
+          "en_US": "https://acme.example"
+        },
+        "preferredLocale": {
+          "country": "US",
+          "language": "en"
+        }
+      },
+      "logoV2": {
+        "cropped": "urn:li:digitalmediaAsset:C4D0BAQ",
+        "original": "urn:li:digitalmediaAsset:C4D0BAQ",
+        "cropInfo": {
+          "x": 0,
+          "y": 0,
+          "width": 400,
+          "height": 400
+        }
+      },
+      "foundedOn": {
+        "year": 1999
+      },
+      "defaultLocale": {
+        "country": "US",
+        "language": "en"
+      },
+      "organizationType": "PRIVATELY_HELD",
+      "organizationStatus": "OPERATING",
+      "primaryOrganizationType": "NONE",
+      "staffCountRange": "SIZE_51_TO_200",
+      "versionTag": "42",
+      "industries": [
+        "urn:li:industry:31"
+      ],
+      "localizedSpecialties": [
+        "Hospitality",
+        "Revenue management"
+      ],
+      "groups": [
+        "urn:li:group:777"
+      ],
+      "alternativeNames": [
+        {
+          "locale": {
+            "country": "FR",
+            "language": "fr"
+          },
+          "value": "H\u00f4tels Acme"
+        }
+      ],
+      "locations": [
+        {
+          "locationType": "HEADQUARTERS",
+          "geoLocation": "urn:li:geo:103644278",
+          "address": {
+            "city": "Austin",
+            "country": "US",
+            "geographicArea": "TX",
+            "line1": "1 Main St",
+            "postalCode": "78701"
+          },
+          "streetAddressFieldState": "VISIBLE"
+        }
+      ]
+    }
+  },
+  "statuses": {
+    "1001": 200
+  },
+  "errors": {}
+}

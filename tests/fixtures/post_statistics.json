@@ -1,0 +1,39 @@
+{
+  "elements": [
+    {
+      "ugcPost": "urn:li:ugcPost:7300000000000000001",
+      "totalShareStatistics": {
+        "uniqueImpressionsCount": 800,
+        "shareCount": 4,
+        "engagement": 0.031,
+        "clickCount": 20,
+        "likeCount": 15,
+        "impressionCount": 1000,
+        "commentCount": 2,
+        "shareMentionsCount": 0,
+        "commentMentionsCount": 1
+      },
+      "organizationalEntity": "urn:li:organization:1001"
+    },
+    {
+      "share": "urn:li:share:7290000000000000002",
+      "totalShareStatistics": {
+        "uniqueImpressionsCount": 800,
+        "shareCount": 4,
+        "engagement": 0.031,
+        "clickCount": 20,
+        "likeCount": 3,
+        "impressionCount": 1000,
+        "commentCount": 2,
+        "shareMentionsCount": 0,
+        "commentMentionsCount": 1
+      },
+      "organizationalEntity": "urn:li:organization:1001"
+    }
+  ],
+  "paging": {
+    "count": 10,
+    "start": 0,
+    "links": []
+  }
+}

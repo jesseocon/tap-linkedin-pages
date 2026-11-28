@@ -1,0 +1,28 @@
+[project]
+name = "tap-linkedin-pages"
+version = "0.1.0"
+description = "Singer tap for LinkedIn Company Pages (Pages, posts, follower, page, share and video statistics) with Fivetran's table names, built with the Meltano Singer SDK."
+readme = "README.md"
+authors = [{ name = "Jesse Ocon", email = "jesse.ocon@growthnirvana.com" }]
+keywords = ["ELT", "LinkedIn", "LinkedInPages"]
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = [
+    "singer-sdk~=0.47.4",
+    "requests~=2.32.3",
+]
+
+[project.scripts]
+tap-linkedin-pages = "tap_linkedin_pages.tap:TapLinkedInPages.cli"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+addopts = ["-ra"]
+testpaths = ["tests"]
+
+[build-system]
+requires = ["hatchling>=1,<2"]
+build-backend = "hatchling.build"

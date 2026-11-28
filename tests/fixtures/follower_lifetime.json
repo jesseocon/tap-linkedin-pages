@@ -1,0 +1,81 @@
+{
+  "elements": [
+    {
+      "organizationalEntity": "urn:li:organization:1001",
+      "followerCountsByAssociationType": [
+        {
+          "followerCounts": {
+            "organicFollowerCount": 5,
+            "paidFollowerCount": 0
+          },
+          "associationType": "EMPLOYEE"
+        },
+        {
+          "followerCounts": {
+            "organicFollowerCount": 900,
+            "paidFollowerCount": 12
+          }
+        }
+      ],
+      "followerCountsBySeniority": [
+        {
+          "followerCounts": {
+            "organicFollowerCount": 40,
+            "paidFollowerCount": 1
+          },
+          "seniority": "urn:li:seniority:4"
+        }
+      ],
+      "followerCountsByIndustry": [
+        {
+          "followerCounts": {
+            "organicFollowerCount": 30,
+            "paidFollowerCount": 2
+          },
+          "industry": "urn:li:industry:31"
+        }
+      ],
+      "followerCountsByFunction": [
+        {
+          "followerCounts": {
+            "organicFollowerCount": 20,
+            "paidFollowerCount": 0
+          },
+          "function": "urn:li:function:12"
+        }
+      ],
+      "followerCountsByStaffCountRange": [
+        {
+          "followerCounts": {
+            "organicFollowerCount": 10,
+            "paidFollowerCount": 0
+          },
+          "staffCountRange": "SIZE_1"
+        }
+      ],
+      "followerCountsByGeoCountry": [
+        {
+          "followerCounts": {
+            "organicFollowerCount": 600,
+            "paidFollowerCount": 10
+          },
+          "geo": "urn:li:geo:103644278"
+        }
+      ],
+      "followerCountsByGeo": [
+        {
+          "followerCounts": {
+            "organicFollowerCount": 300,
+            "paidFollowerCount": 3
+          },
+          "geo": "urn:li:geo:90000064"
+        }
+      ]
+    }
+  ],
+  "paging": {
+    "count": 10,
+    "start": 0,
+    "links": []
+  }
+}

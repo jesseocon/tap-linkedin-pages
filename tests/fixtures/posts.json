@@ -1,0 +1,130 @@
+{
+  "elements": [
+    {
+      "id": "urn:li:ugcPost:7300000000000000001",
+      "author": "urn:li:organization:1001",
+      "commentary": "Our new lobby",
+      "visibility": "PUBLIC",
+      "distribution": {
+        "feedDistribution": "MAIN_FEED",
+        "targetEntities": [
+          {
+            "seniorities": [
+              "urn:li:seniority:4"
+            ],
+            "industries": [
+              "urn:li:industry:31"
+            ],
+            "locations": [
+              "urn:li:geo:103644278"
+            ],
+            "interfaceLocales": [
+              {
+                "country": "US",
+                "language": "en"
+              }
+            ],
+            "staffCountRanges": [
+              "SIZE_11_TO_50"
+            ],
+            "jobFunctions": [
+              "urn:li:function:12"
+            ]
+          }
+        ],
+        "thirdPartyDistributionChannels": []
+      },
+      "content": {
+        "media": {
+          "id": "urn:li:video:C5605AQ",
+          "title": "Lobby tour"
+        }
+      },
+      "lifecycleState": "PUBLISHED",
+      "lifecycleStateInfo": {
+        "isEditedByAuthor": true
+      },
+      "isReshareDisabledByAuthor": false,
+      "createdAt": 1794960000000,
+      "lastModifiedAt": 1795132800000,
+      "publishedAt": 1794960000000,
+      "adContext": {
+        "isDsc": false
+      }
+    },
+    {
+      "id": "urn:li:share:7290000000000000002",
+      "author": "urn:li:organization:1001",
+      "commentary": "Vote!",
+      "visibility": "PUBLIC",
+      "distribution": {
+        "feedDistribution": "MAIN_FEED",
+        "targetEntities": [],
+        "thirdPartyDistributionChannels": []
+      },
+      "content": {
+        "poll": {
+          "question": "Pool or gym?",
+          "options": [
+            {
+              "text": "Pool",
+              "voteCount": 7,
+              "isVotedByViewer": false
+            },
+            {
+              "text": "Gym",
+              "voteCount": 3
+            }
+          ],
+          "settings": {
+            "duration": "THREE_DAYS",
+            "voteSelectionType": "SINGLE_VOTE",
+            "isVoterVisibleToAuthor": true
+          },
+          "uniqueVotersCount": 10
+        }
+      },
+      "lifecycleState": "PUBLISHED",
+      "createdAt": 1794268800000,
+      "lastModifiedAt": 1794268800000,
+      "publishedAt": 1794268800000
+    },
+    {
+      "id": "urn:li:ugcPost:7200000000000000003",
+      "author": "urn:li:organization:1001",
+      "commentary": "Carousel",
+      "visibility": "PUBLIC",
+      "content": {
+        "carousel": {
+          "cards": [
+            {
+              "media": {
+                "id": "urn:li:image:C4E10AQ",
+                "title": "Room"
+              },
+              "landingPage": "https://acme.example/rooms"
+            }
+          ]
+        }
+      },
+      "lifecycleState": "PUBLISHED",
+      "createdAt": 1780272000000,
+      "lastModifiedAt": 1780272000000,
+      "publishedAt": 1780272000000
+    },
+    {
+      "id": "urn:li:share:7000000000000000004",
+      "author": "urn:li:organization:1001",
+      "commentary": "Old",
+      "visibility": "PUBLIC",
+      "lifecycleState": "PUBLISHED",
+      "createdAt": 1735689600000,
+      "lastModifiedAt": 1735689600000
+    }
+  ],
+  "paging": {
+    "count": 100,
+    "start": 0,
+    "links": []
+  }
+}

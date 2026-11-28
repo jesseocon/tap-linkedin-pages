@@ -1,0 +1,24 @@
+{
+  "statuses": {},
+  "results": {
+    "103644278": {
+      "defaultLocalizedName": {
+        "locale": {
+          "country": "US",
+          "language": "en"
+        },
+        "value": "United States"
+      }
+    },
+    "90000064": {
+      "defaultLocalizedName": {
+        "locale": {
+          "country": "US",
+          "language": "en"
+        },
+        "value": "Austin, Texas Metropolitan Area"
+      }
+    }
+  },
+  "errors": {}
+}

@@ -1,0 +1,119 @@
+{
+  "elements": [
+    {
+      "organization": "urn:li:organization:1001",
+      "totalPageStatistics": {
+        "views": {
+          "allPageViews": {
+            "pageViews": 120
+          },
+          "allDesktopPageViews": {
+            "pageViews": 70
+          },
+          "allMobilePageViews": {
+            "pageViews": 50
+          },
+          "overviewPageViews": {
+            "pageViews": 80
+          },
+          "careersPageViews": {
+            "pageViews": 5
+          },
+          "mobileAboutPageViews": {
+            "pageViews": 3
+          }
+        },
+        "clicks": {
+          "careersPageClicks": {
+            "careersPageBannerPromoClicks": 1,
+            "careersPageEmployeesClicks": 2,
+            "careersPagePromoLinksClicks": 0,
+            "careersPageJobsClicks": 4
+          },
+          "mobileCareersPageClicks": {
+            "careersPageEmployeesClicks": 1,
+            "careersPagePromoLinksClicks": 0,
+            "careersPageJobsClicks": 2
+          }
+        }
+      },
+      "pageStatisticsBySeniority": [
+        {
+          "pageStatistics": {
+            "views": {
+              "allPageViews": {
+                "pageViews": 10
+              }
+            }
+          },
+          "seniority": "urn:li:seniority:4"
+        }
+      ],
+      "pageStatisticsByIndustryV2": [
+        {
+          "pageStatistics": {
+            "views": {
+              "allPageViews": {
+                "pageViews": 9
+              }
+            }
+          },
+          "industryV2": "urn:li:industry:31"
+        }
+      ],
+      "pageStatisticsByFunction": [
+        {
+          "pageStatistics": {
+            "views": {
+              "allPageViews": {
+                "pageViews": 8
+              }
+            }
+          },
+          "function": "urn:li:function:12"
+        }
+      ],
+      "pageStatisticsByStaffCountRange": [
+        {
+          "pageStatistics": {
+            "views": {
+              "allPageViews": {
+                "pageViews": 7
+              }
+            }
+          },
+          "staffCountRange": "SIZE_11_TO_50"
+        }
+      ],
+      "pageStatisticsByGeoCountry": [
+        {
+          "pageStatistics": {
+            "views": {
+              "allPageViews": {
+                "pageViews": 6
+              }
+            }
+          },
+          "geo": "urn:li:geo:103644278"
+        }
+      ],
+      "pageStatisticsByGeo": [
+        {
+          "pageStatistics": {
+            "views": {
+              "allPageViews": {
+                "pageViews": 5
+              }
+            }
+          },
+          "geo": "urn:li:geo:90000064"
+        }
+      ]
+    }
+  ],
+  "paging": {
+    "count": 10,
+    "start": 0,
+    "links": []
+  }
+}
